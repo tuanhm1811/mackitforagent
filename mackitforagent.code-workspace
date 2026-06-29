@@ -1,0 +1,26 @@
+{
+  "folders": [
+    {
+      "name": "mackitforagent",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.associations": {
+      "*.odin": "odin"
+    },
+    "files.exclude": {
+      "**/.DS_Store": true
+    },
+    "editor.insertSpaces": false,
+    "editor.tabSize": 4,
+    "[odin]": {
+      "editor.insertSpaces": false,
+      "editor.tabSize": 4,
+      "editor.detectIndentation": false
+    },
+    "terminal.integrated.env.osx": {
+      "PATH": "/opt/homebrew/bin:${env:PATH}"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+build/
+*.bin
+*.o
+*.dSYM/
+.DS_Store
+.idea/
+.vscode/
+!mackitforagent.code-workspace
